@@ -5,63 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Grid Digital — Em breve</title>
   <meta name="description" content="Grid Digital — site em construção. Em breve.">
-  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #0b1220;
-      color: #e6edf7;
+      background: #f8fafc;
+      color: #0b1f33;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       padding: 24px;
       background-image:
-        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+        linear-gradient(rgba(11,31,51,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(11,31,51,0.05) 1px, transparent 1px);
       background-size: 40px 40px;
     }
-    h1 {
-      font-size: clamp(2.5rem, 8vw, 4.5rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-    h1 span { color: #38bdf8; }
+    h1 { margin: 0; }
+    .logo { display: block; width: min(420px, 85vw); height: auto; margin: 0 auto; }
     p {
-      margin-top: 16px;
-      font-size: clamp(1rem, 3vw, 1.25rem);
-      color: #94a3b8;
+      margin-top: 28px;
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      color: #475569;
       letter-spacing: 0.2em;
       text-transform: uppercase;
     }
-    .logo { display: block; margin: 0 auto 24px; width: 96px; height: 96px; }
     .contato {
       display: inline-block;
       margin-top: 32px;
       padding: 10px 22px;
-      border: 1px solid #38bdf8;
+      border: 1.5px solid #14b8a6;
       border-radius: 999px;
-      color: #38bdf8;
+      color: #0f766e;
       text-decoration: none;
       font-size: 1rem;
       transition: background .2s, color .2s;
     }
-    .contato:hover { background: #38bdf8; color: #0b1220; }
+    .contato:hover { background: #14b8a6; color: #fff; }
     footer {
       position: fixed;
       bottom: 20px;
       left: 0; right: 0;
       font-size: 0.8rem;
-      color: #475569;
+      color: #94a3b8;
     }
   </style>
 </head>
 <body>
   <main>
-    <img class="logo" src="logo.svg" alt="Logo Grid Digital" width="96" height="96">
-    <h1>Grid <span>Digital</span></h1>
+    <h1><img class="logo" src="logo.svg" alt="Grid Digital"></h1>
     <p>Em breve · Site em construção</p>
     <a class="contato" href="mailto:contato@griddigital.com.br">contato@griddigital.com.br</a>
   </main>
