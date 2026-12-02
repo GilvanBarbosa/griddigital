@@ -5,30 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Grid Digital — Em breve</title>
   <meta name="description" content="Grid Digital — site em construção. Em breve.">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0B1F33">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #f8fafc;
-      color: #0b1f33;
+      background: #0b1f33;
+      color: #f8fafc;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       padding: 24px;
       background-image:
-        linear-gradient(rgba(11,31,51,0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(11,31,51,0.05) 1px, transparent 1px);
-      background-size: 40px 40px;
+        radial-gradient(ellipse at center, rgba(20,184,166,0.10), transparent 60%),
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 40px 40px, 40px 40px;
     }
     h1 { margin: 0; }
-    .logo { display: block; width: min(420px, 85vw); height: auto; margin: 0 auto; }
+    .logo { display: block; width: min(440px, 85vw); height: auto; margin: 0 auto; }
     p {
       margin-top: 28px;
       font-size: clamp(1rem, 3vw, 1.2rem);
-      color: #475569;
+      color: #94a3b8;
       letter-spacing: 0.2em;
       text-transform: uppercase;
     }
@@ -38,24 +40,24 @@
       padding: 10px 22px;
       border: 1.5px solid #14b8a6;
       border-radius: 999px;
-      color: #0f766e;
+      color: #14b8a6;
       text-decoration: none;
       font-size: 1rem;
       transition: background .2s, color .2s;
     }
-    .contato:hover { background: #14b8a6; color: #fff; }
+    .contato:hover { background: #14b8a6; color: #0b1f33; }
     footer {
       position: fixed;
       bottom: 20px;
       left: 0; right: 0;
       font-size: 0.8rem;
-      color: #94a3b8;
+      color: #64748b;
     }
   </style>
 </head>
 <body>
   <main>
-    <h1><img class="logo" src="logo.svg" alt="Grid Digital"></h1>
+    <h1><img class="logo" src="grid-digital-logo-clara.svg?v=3" alt="Grid Digital"></h1>
     <p>Em breve · Site em construção</p>
     <a class="contato" href="mailto:gilvan.barbosa@ceca.ufal.br">gilvan.barbosa@ceca.ufal.br</a>
   </main>
